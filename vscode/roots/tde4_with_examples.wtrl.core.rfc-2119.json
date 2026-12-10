@@ -1,12 +1,12 @@
 {
-    "$schema": "https://sci-d-vis.com/schema/wtrl-json-0.1.0.schema.json",
-    "$id": "urn:waterlint:wtrl-json:0.20.4:core:rfc-2119:9ded74caca9f4318ef2a311d1d43a4b26f0fb755827ddb3b0bdbcfe6d4c5366d",
+    "$schema": "https://sci-d-vis.com/schema/wtrl-json-0.3.0.schema.json",
+    "$id": "urn:waterlint:wtrl-json:0.26.1:core:rfc-2119:bb7d2b4df69769cfa49dc46f7ced2b09e7f57f0eaac1c785d1a825fa8b32c07d",
     "__WTRL_VERSION__": {
-        "waterloo": "0.12.4",
-        "schema": "0.1.0"
+        "waterloo": "0.26.1",
+        "schema": "0.3.0"
     },
     "__WTRL_META__": {
-        "generated_at": "2026-07-10T18:22:34+02:00",
+        "generated_at": "2026-12-10T11:08:10+01:00",
         "generator": "waterlint",
         "scope": "core",
         "flavour": "rfc-2119"
@@ -1091,12 +1091,18 @@
             "doc_lines": [
                 "|type|`List[float]` with exactly two elements representing the x and y components of a 2D vector."
             ],
+            "doc_blocks": [
+                "|type|`List[float]` with exactly two elements representing the x and y components of a 2D vector."
+            ],
             "annotation": "list[float]",
             "doc_lines_kind": "type"
         },
         "tde4.Vector3D_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`List[float]` with exactly three elements representing the x, y, and z components of a 3D vector."
+            ],
+            "doc_blocks": [
                 "|type|`List[float]` with exactly three elements representing the x, y, and z components of a 3D vector."
             ],
             "annotation": "list[float]",
@@ -1107,12 +1113,18 @@
             "doc_lines": [
                 "|type|`List[Vector2D_t]` - 2*2-matrix in |term|`Row_major` layout."
             ],
+            "doc_blocks": [
+                "|type|`List[Vector2D_t]` - 2*2-matrix in |term|`Row_major` layout."
+            ],
             "annotation": "list[list[float]]",
             "doc_lines_kind": "type"
         },
         "tde4.Matrix3D_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`List[Vector3D_t]` - 3*3-matrix in |term|`Row_major` layout."
+            ],
+            "doc_blocks": [
                 "|type|`List[Vector3D_t]` - 3*3-matrix in |term|`Row_major` layout."
             ],
             "annotation": "list[list[float]]",
@@ -1123,12 +1135,18 @@
             "doc_lines": [
                 "|type|`str`"
             ],
+            "doc_blocks": [
+                "|type|`str`"
+            ],
             "annotation": "str",
             "doc_lines_kind": "type"
         },
         "tde4.DBObjID_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`str`"
+            ],
+            "doc_blocks": [
                 "|type|`str`"
             ],
             "annotation": "str",
@@ -1139,12 +1157,18 @@
             "doc_lines": [
                 "|type|`str`"
             ],
+            "doc_blocks": [
+                "|type|`str`"
+            ],
             "annotation": "str",
             "doc_lines_kind": "type"
         },
         "tde4.CameraID_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`str`"
+            ],
+            "doc_blocks": [
                 "|type|`str`"
             ],
             "annotation": "str",
@@ -1155,12 +1179,18 @@
             "doc_lines": [
                 "|type|`str`"
             ],
+            "doc_blocks": [
+                "|type|`str`"
+            ],
             "annotation": "str",
             "doc_lines_kind": "type"
         },
         "tde4.RequesterID_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`str`"
+            ],
+            "doc_blocks": [
                 "|type|`str`"
             ],
             "annotation": "str",
@@ -1171,6 +1201,9 @@
             "doc_lines": [
                 "|type|`str`"
             ],
+            "doc_blocks": [
+                "|type|`str`"
+            ],
             "annotation": "str",
             "doc_lines_kind": "type"
         },
@@ -1179,12 +1212,27 @@
             "doc_lines": [
                 "|type|`List[Vector2D_t]`"
             ],
+            "doc_blocks": [
+                "|type|`List[Vector2D_t]`"
+            ],
             "annotation": "list[list[float]]",
             "doc_lines_kind": "type"
         },
         "tde4.AimDirection_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.set3DModelSurveyFlagMode`.",
+                "Possible values are:",
+                "* |value|`\"AIM_NONE\"`",
+                "* |value|`\"AIM_X\"`",
+                "* |value|`\"AIM_Y\"`",
+                "* |value|`\"AIM_Z\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.get3DModelAimPoint <wtrl://tde4.get3DModelAimPoint>`",
+                "* |ref|`tde4.set3DModelAimPoint <wtrl://tde4.set3DModelAimPoint>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.set3DModelSurveyFlagMode`.",
                 "Possible values are:",
                 "* |value|`\"AIM_NONE\"`",
@@ -1212,6 +1260,17 @@
                 "* |ref|`tde4.set3DModelBackfaceCullingMode <wtrl://tde4.set3DModelBackfaceCullingMode>`",
                 "* |ref|`tde4.set3DPolygonalCullingMode <wtrl://tde4.set3DPolygonalCullingMode>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"BF_CULLING_OFF\"`",
+                "* |value|`\"BF_CULLING_REGULAR\"`",
+                "* |value|`\"BF_CULLING_INVERTED\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.get3DModelBackfaceCullingMode <wtrl://tde4.get3DModelBackfaceCullingMode>`",
+                "* |ref|`tde4.set3DModelBackfaceCullingMode <wtrl://tde4.set3DModelBackfaceCullingMode>`",
+                "* |ref|`tde4.set3DPolygonalCullingMode <wtrl://tde4.set3DPolygonalCullingMode>`"
+            ],
             "annotation": "Literal['BF_CULLING_OFF', 'BF_CULLING_REGULAR', 'BF_CULLING_INVERTED']",
             "doc_lines_kind": "type"
         },
@@ -1229,12 +1288,34 @@
                 "* |ref|`tde4.getPointBlurring <wtrl://tde4.getPointBlurring>`",
                 "* |ref|`tde4.setPointBlurring <wtrl://tde4.setPointBlurring>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"BLUR_NONE\"`",
+                "* |value|`\"BLUR_3X3\"`",
+                "* |value|`\"BLUR_5X5\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.setTrackEngineBlurring <wtrl://tde4.setTrackEngineBlurring>`",
+                "* |ref|`tde4.setGPUTrackEngineBlurring <wtrl://tde4.setGPUTrackEngineBlurring>`",
+                "* |ref|`tde4.getPointBlurring <wtrl://tde4.getPointBlurring>`",
+                "* |ref|`tde4.setPointBlurring <wtrl://tde4.setPointBlurring>`"
+            ],
             "annotation": "Literal['BLUR_NONE', 'BLUR_3X3', 'BLUR_5X5']",
             "doc_lines_kind": "type"
         },
         "tde4.CameraType_t": {
             "doc": {},
             "doc_lines": [
+                "Describes the type of a camera object. Required by |func|`tde4.createCamera`.",
+                "Possible values are:",
+                "* |value|`\"SEQUENCE\"` - Represents a camera that is defined by a sequence of frames.",
+                "* |value|`\"REF_FRAME\"` - Represents a camera that is defined by a single reference frame.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.createCamera <wtrl://tde4.createCamera>`",
+                "* |ref|`tde4.getCameraType <wtrl://tde4.getCameraType>`"
+            ],
+            "doc_blocks": [
                 "Describes the type of a camera object. Required by |func|`tde4.createCamera`.",
                 "Possible values are:",
                 "* |value|`\"SEQUENCE\"` - Represents a camera that is defined by a sequence of frames.",
@@ -1270,12 +1351,43 @@
                 "* |ref|`tde4.getCurveKeyMode <wtrl://tde4.getCurveKeyMode>`",
                 "* |ref|`tde4.setCurveKeyMode <wtrl://tde4.setCurveKeyMode>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.setCurveKeyMode`.",
+                "In 3DE4, spline behavior is determined by the modes of adjacent keys.",
+                "A segment uses the lowest polynomial degree that satisfies the key constraints.",
+                "Possible values are:",
+                "* |value|`\"LINEAR\"`: No direct tangent control at this key. Tangent(s) are implied by the minimal-degree interpolation constraints. Two neighboring |value|`\"LINEAR\"` keys produce a straight segment.",
+                "* |value|`\"BROKEN\"`: Left and right tangents are independently editable. The function is continuous at the key, but generally not differentiable there.",
+                "|",
+                "Common corollaries:",
+                "* |value|`\"LINEAR\"`-|value|`\"BROKEN\"` typically yields a quadratic segment.",
+                "* |value|`\"BROKEN\"`-|value|`\"BROKEN\"` typically yields a cubic segment.",
+                "* |value|`\"SMOOTH\"`: Left and right tangents are coupled (same direction/shape constraint) and editable as a smooth pair. Adjacent segments are typically quadratic or cubic.",
+                "|",
+                "Endpoint behavior:",
+                "Curves are extrapolated constantly outside the key range.",
+                "Therefore, even an endpoint key in |value|`\"SMOOTH\"` mode is generally not differentiable at the boundary.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCurveKeyMode <wtrl://tde4.getCurveKeyMode>`",
+                "* |ref|`tde4.setCurveKeyMode <wtrl://tde4.setCurveKeyMode>`"
+            ],
             "annotation": "Literal['LINEAR', 'BROKEN', 'SMOOTH']",
             "doc_lines_kind": "type"
         },
         "tde4.CurveMode_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"ROTPOS_CURVES\"`",
+                "* |value|`\"ZOOM_CURVES\"`",
+                "* |value|`\"STEREO_CURVES\"`",
+                "* |value|`\"DISTORTION_CURVES\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCurrentCurveMode <wtrl://tde4.getCurrentCurveMode>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"ROTPOS_CURVES\"`",
                 "* |value|`\"ZOOM_CURVES\"`",
@@ -1301,12 +1413,33 @@
                 "* |ref|`tde4.getLensDynamicDistortionMode <wtrl://tde4.getLensDynamicDistortionMode>`",
                 "* |ref|`tde4.setLensDynamicDistortionMode <wtrl://tde4.setLensDynamicDistortionMode>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"DISTORTION_STATIC\"`",
+                "* |value|`\"DISTORTION_DYNAMIC_FOCAL_LENGTH\"`",
+                "* |value|`\"DISTORTION_DYNAMIC_FOCUS_DISTANCE\"`",
+                "* |value|`\"DISTORTION_DYNAMIC_FOCAL_AND_FOCUS\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getLensDynamicDistortionMode <wtrl://tde4.getLensDynamicDistortionMode>`",
+                "* |ref|`tde4.setLensDynamicDistortionMode <wtrl://tde4.setLensDynamicDistortionMode>`"
+            ],
             "annotation": "Literal['DISTORTION_STATIC', 'DISTORTION_DYNAMIC_FOCAL_LENGTH', 'DISTORTION_DYNAMIC_FOCUS_DISTANCE', 'DISTORTION_DYNAMIC_FOCAL_AND_FOCUS']",
             "doc_lines_kind": "type"
         },
         "tde4.Filter1DMode_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.filter1D`.",
+                "Possible values are:",
+                "* |value|`\"FOURIER_FILTER\"`",
+                "* |value|`\"GAUSS_FILTER\"`",
+                "* |value|`\"BUTTERWORTH_FILTER\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.filter1D <wtrl://tde4.filter1D>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.filter1D`.",
                 "Possible values are:",
                 "* |value|`\"FOURIER_FILTER\"`",
@@ -1331,12 +1464,32 @@
                 "* |ref|`tde4.getCameraFocalLengthMode <wtrl://tde4.getCameraFocalLengthMode>`",
                 "* |ref|`tde4.setCameraFocalLengthMode <wtrl://tde4.setCameraFocalLengthMode>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"FOCAL_USE_FROM_LENS\"`",
+                "* |value|`\"FOCAL_STATIC\"`",
+                "* |value|`\"FOCAL_DYNAMIC\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraFocalLengthMode <wtrl://tde4.getCameraFocalLengthMode>`",
+                "* |ref|`tde4.setCameraFocalLengthMode <wtrl://tde4.setCameraFocalLengthMode>`"
+            ],
             "annotation": "Literal['FOCAL_USE_FROM_LENS', 'FOCAL_STATIC', 'FOCAL_DYNAMIC']",
             "doc_lines_kind": "type"
         },
         "tde4.FocusMode_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"FOCUS_USE_FROM_LENS\"`",
+                "* |value|`\"FOCUS_STATIC\"`",
+                "* |value|`\"FOCUS_DYNAMIC\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraFocusMode <wtrl://tde4.getCameraFocusMode>`",
+                "* |ref|`tde4.setCameraFocusMode <wtrl://tde4.setCameraFocusMode>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"FOCUS_USE_FROM_LENS\"`",
                 "* |value|`\"FOCUS_STATIC\"`",
@@ -1361,6 +1514,16 @@
                 "Referenced by:",
                 "* |ref|`tde4.convert2DPositionRegularToLLC <wtrl://tde4.convert2DPositionRegularToLLC>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.getNearClippingPlaneCalculation`.",
+                "Possible values are:",
+                "|value|`\"FRONT\"`",
+                "|value|`\"REAR\"`",
+                "|value|`\"ERROR\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.convert2DPositionRegularToLLC <wtrl://tde4.convert2DPositionRegularToLLC>`"
+            ],
             "annotation": "Literal['FRONT', 'REAR', 'ERROR']",
             "doc_lines_kind": "type"
         },
@@ -1376,12 +1539,39 @@
                 "Referenced by:",
                 "* |ref|`tde4.getGPUTrackEngineProcedureStatus <wtrl://tde4.getGPUTrackEngineProcedureStatus>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.getTrackEngineProcedureDeviation`.",
+                "Possible values are:",
+                "* |value|`\"GT_ERROR\"`",
+                "* |value|`\"GT_GOOD\"`",
+                "* |value|`\"GT_BAD\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getGPUTrackEngineProcedureStatus <wtrl://tde4.getGPUTrackEngineProcedureStatus>`"
+            ],
             "annotation": "Literal['GT_ERROR', 'GT_GOOD', 'GT_BAD']",
             "doc_lines_kind": "type"
         },
         "tde4.HomCalcMode_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"HOM_TY\"`",
+                "* |value|`\"HOM_STY\"`",
+                "* |value|`\"HOM_RTY\"`",
+                "* |value|`\"HOM_SRTY\"`",
+                "* |value|`\"HOM_SRTYP\"`",
+                "* |value|`\"HOM_T\"`",
+                "* |value|`\"HOM_ST\"`",
+                "* |value|`\"HOM_RT\"`",
+                "* |value|`\"HOM_SRT\"`",
+                "* |value|`\"HOM_SRTP\"`",
+                "* |value|`\"HOM_HOM\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.calcHomography2D <wtrl://tde4.calcHomography2D>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"HOM_TY\"`",
                 "* |value|`\"HOM_STY\"`",
@@ -1414,6 +1604,17 @@
                 "Referenced by:",
                 "* |ref|`tde4.getIControlsCurvesCurve <wtrl://tde4.getIControlsCurvesCurve>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.getIControlsCurvesCurve`.",
+                "Possible values are:",
+                "* |value|`\"LUMINANCE\"`",
+                "* |value|`\"RED\"`",
+                "* |value|`\"GREEN\"`",
+                "* |value|`\"BLUE\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getIControlsCurvesCurve <wtrl://tde4.getIControlsCurvesCurve>`"
+            ],
             "annotation": "Literal['LUMINANCE', 'RED', 'GREEN', 'BLUE']",
             "doc_lines_kind": "type"
         },
@@ -1428,12 +1629,31 @@
                 "Referenced by:",
                 "* |ref|`tde4.saveRenderCacheZBuffer <wtrl://tde4.saveRenderCacheZBuffer>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"IMAGE_JPEG\"`",
+                "* |value|`\"IMAGE_TIFF\"`",
+                "* |value|`\"IMAGE_OPENEXR\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.saveRenderCacheZBuffer <wtrl://tde4.saveRenderCacheZBuffer>`"
+            ],
             "annotation": "Literal['IMAGE_JPEG', 'IMAGE_TIFF', 'IMAGE_OPENEXR']",
             "doc_lines_kind": "type"
         },
         "tde4.ImageFileTypeRGB_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"IMAGE_JPEG\"`",
+                "* |value|`\"IMAGE_TIFF\"`",
+                "* |value|`\"IMAGE_PNG\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.saveRenderCacheFrame <wtrl://tde4.saveRenderCacheFrame>`",
+                "* |ref|`tde4.saveMainWindowScreenShot <wtrl://tde4.saveMainWindowScreenShot>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"IMAGE_JPEG\"`",
                 "* |value|`\"IMAGE_TIFF\"`",
@@ -1460,12 +1680,33 @@
                 "* |ref|`tde4.setCameraImageMaskType <wtrl://tde4.setCameraImageMaskType>`",
                 "* |ref|`tde4.setCameraImageType <wtrl://tde4.setCameraImageType>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"NONINTERLACE\"`",
+                "* |value|`\"INTERLACE_EVEN\"`",
+                "* |value|`\"INTERLACE_ODD\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraImageMaskType <wtrl://tde4.getCameraImageMaskType>`",
+                "* |ref|`tde4.getCameraImageType <wtrl://tde4.getCameraImageType>`",
+                "* |ref|`tde4.setCameraImageMaskType <wtrl://tde4.setCameraImageMaskType>`",
+                "* |ref|`tde4.setCameraImageType <wtrl://tde4.setCameraImageType>`"
+            ],
             "annotation": "Literal['NONINTERLACE', 'INTERLACE_EVEN', 'INTERLACE_ODD']",
             "doc_lines_kind": "type"
         },
         "tde4.PolynomialRepresentation_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.approximateByPolynomial2`.",
+                "Possible values are:",
+                "* |value|`\"CHEBYSHEV1\"`",
+                "* |value|`\"MONOMIAL\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.approximateByPolynomial2 <wtrl://tde4.approximateByPolynomial2>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.approximateByPolynomial2`.",
                 "Possible values are:",
                 "* |value|`\"CHEBYSHEV1\"`",
@@ -1489,12 +1730,34 @@
                 "* |ref|`tde4.getListWidgetItemType <wtrl://tde4.getListWidgetItemType>`",
                 "* |ref|`tde4.insertListWidgetItem <wtrl://tde4.insertListWidgetItem>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.getListWidgetItemType`.",
+                "Possible values are:",
+                "* |value|`\"LIST_ITEM_NODE\"`",
+                "* |value|`\"LIST_ITEM_ATOM\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getListWidgetItemType <wtrl://tde4.getListWidgetItemType>`",
+                "* |ref|`tde4.insertListWidgetItem <wtrl://tde4.insertListWidgetItem>`"
+            ],
             "annotation": "Literal['LIST_ITEM_NODE', 'LIST_ITEM_ATOM']",
             "doc_lines_kind": "type"
         },
         "tde4.LSFResult_t": {
             "doc": {},
             "doc_lines": [
+                "Returntype of |func|`tde4.calcCameraLSF` and |func|`tde4.calcObjectLSF`.",
+                "Represents the result of a least-squares fit, containing the following fields:",
+                "|var|`position`: |type|`Vector3D_t`, the position of the fitted camera or object.",
+                "|var|`rotation`: |type|`Vector3D_t`, the rotation of the fitted camera or object as Euler angles in |term|`Rotation_order_ZXY`.",
+                "|var|`focal_length_cm`: |type|`float`, the focal length of the fitted camera in centimeters.",
+                "|var|`deviation_px`: |type|`float`, the average reprojection error of the points used for fitting, measured in pixels.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.calcCameraLSF <wtrl://tde4.calcCameraLSF>`",
+                "* |ref|`tde4.calcObjectLSF <wtrl://tde4.calcObjectLSF>`"
+            ],
+            "doc_blocks": [
                 "Returntype of |func|`tde4.calcCameraLSF` and |func|`tde4.calcObjectLSF`.",
                 "Represents the result of a least-squares fit, containing the following fields:",
                 "|var|`position`: |type|`Vector3D_t`, the position of the fitted camera or object.",
@@ -1523,12 +1786,34 @@
                 "Referenced by:",
                 "* |ref|`tde4.set3DAreaWidgetManipulatorMode <wtrl://tde4.set3DAreaWidgetManipulatorMode>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.set3DAreaWidgetManipulatorMode`.",
+                "Possible values are:",
+                "* |value|`\"3D_MANIP_NONE\"`",
+                "* |value|`\"3D_MANIP_TRANSLATE\"`",
+                "* |value|`\"3D_MANIP_ROTATE\"`",
+                "* |value|`\"3D_MANIP_SCALE\"`",
+                "* |value|`\"3D_MANIP_UNISCALE\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.set3DAreaWidgetManipulatorMode <wtrl://tde4.set3DAreaWidgetManipulatorMode>`"
+            ],
             "annotation": "Literal['3D_MANIP_NONE', '3D_MANIP_TRANSLATE', '3D_MANIP_ROTATE', '3D_MANIP_SCALE', '3D_MANIP_UNISCALE']",
             "doc_lines_kind": "type"
         },
         "tde4.MatrixPointStatus2DWithUndef_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"MATRIX_POINT_RELEASED\"`",
+                "* |value|`\"MATRIX_POINT_USER\"`",
+                "* |value|`\"MATRIX_POINT_AUTO\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraMatrixPointStatus <wtrl://tde4.getCameraMatrixPointStatus>`",
+                "* |ref|`tde4.setCameraMatrixPointStatus <wtrl://tde4.setCameraMatrixPointStatus>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"MATRIX_POINT_RELEASED\"`",
                 "* |value|`\"MATRIX_POINT_USER\"`",
@@ -1552,12 +1837,31 @@
                 "Referenced by:",
                 "* |ref|`tde4.addScaleWidget <wtrl://tde4.addScaleWidget>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.addScaleWidget`.",
+                "Possible values are:",
+                "* |value|`\"INT\"`",
+                "* |value|`\"DOUBLE\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.addScaleWidget <wtrl://tde4.addScaleWidget>`"
+            ],
             "annotation": "Literal['INT', 'DOUBLE']",
             "doc_lines_kind": "type"
         },
         "tde4.Object3DType_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"3D_GROUP\"`",
+                "* |value|`\"3D_PRIMITIVE\"`",
+                "* |value|`\"3D_POLYGONAL\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.create3DObject <wtrl://tde4.create3DObject>`",
+                "* |ref|`tde4.get3DObjectType <wtrl://tde4.get3DObjectType>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"3D_GROUP\"`",
                 "* |value|`\"3D_PRIMITIVE\"`",
@@ -1582,12 +1886,43 @@
                 "* |ref|`tde4.getPGroupExtractOverallMotionMode <wtrl://tde4.getPGroupExtractOverallMotionMode>`",
                 "* |ref|`tde4.setPGroupExtractOverallMotionMode <wtrl://tde4.setPGroupExtractOverallMotionMode>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"OVERALL_MOTION_NONE\"`",
+                "* |value|`\"OVERALL_MOTION_AUTO\"`",
+                "* |value|`\"OVERALL_MOTION_MANUAL\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPGroupExtractOverallMotionMode <wtrl://tde4.getPGroupExtractOverallMotionMode>`",
+                "* |ref|`tde4.setPGroupExtractOverallMotionMode <wtrl://tde4.setPGroupExtractOverallMotionMode>`"
+            ],
             "annotation": "Literal['OVERALL_MOTION_NONE', 'OVERALL_MOTION_AUTO', 'OVERALL_MOTION_MANUAL']",
             "doc_lines_kind": "type"
         },
         "tde4.ParameterType_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"ADJUST_LENS_FBACK_WIDTH\"`",
+                "* |value|`\"ADJUST_LENS_FBACK_HEIGHT\"`",
+                "* |value|`\"ADJUST_LENS_FOCAL_LENGTH\"`",
+                "* |value|`\"ADJUST_LENS_FILM_ASPECT\"`",
+                "* |value|`\"ADJUST_LENS_LCO_X\"`",
+                "* |value|`\"ADJUST_LENS_LCO_Y\"`",
+                "* |value|`\"ADJUST_LENS_PIXEL_ASPECT\"`",
+                "* |value|`\"ADJUST_LENS_CUSTOM_FOCUS\"`",
+                "* |value|`\"ADJUST_LENS_DISTORTION_PARAMETER\"`",
+                "* |value|`\"ADJUST_CAMERA_SYNC_TIMESHIFT\"`",
+                "* |value|`\"ADJUST_CAMERA_STEREO_VERTICAL_SHIFT\"`",
+                "* |value|`\"ADJUST_CAMERA_STEREO_DEPTH_SHIFT\"`",
+                "* |value|`\"ADJUST_CAMERA_STEREO_INTEROCULAR\"`",
+                "* |value|`\"ADJUST_CAMERA_ROLLING_SHUTTER\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getParameterAdjustFlag <wtrl://tde4.getParameterAdjustFlag>`",
+                "* |ref|`tde4.setParameterAdjustFlag <wtrl://tde4.setParameterAdjustFlag>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"ADJUST_LENS_FBACK_WIDTH\"`",
                 "* |value|`\"ADJUST_LENS_FBACK_HEIGHT\"`",
@@ -1625,12 +1960,40 @@
                 "Referenced by:",
                 "* |ref|`tde4.getLDModelParameterType <wtrl://tde4.getLDModelParameterType>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"LDP_STRING\"`",
+                "* |value|`\"LDP_DOUBLE\"`",
+                "* |value|`\"LDP_INT\"`",
+                "* |value|`\"LDP_FILE\"`",
+                "* |value|`\"LDP_TOGGLE\"`",
+                "* |value|`\"LDP_DOUBLE_ADJUST\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getLDModelParameterType <wtrl://tde4.getLDModelParameterType>`"
+            ],
             "annotation": "Literal['LDP_STRING', 'LDP_DOUBLE', 'LDP_INT', 'LDP_FILE', 'LDP_TOGGLE', 'LDP_DOUBLE_ADJUST']",
             "doc_lines_kind": "type"
         },
         "tde4.PGroupType_t": {
             "doc": {},
             "doc_lines": [
+                "Describes the type of a point group. Required by |func|`tde4.createPGroup`.",
+                "Possible values are:",
+                "* |value|`\"CAMERA\"` - Represents the point group that is used for camera solving.",
+                "Each point in this group corresponds to a 3D point in the scene that is tracked in the footage and used for solving the camera.",
+                "There can be at most one point group of this type in a project.",
+                "* |value|`\"OBJECT\"` - Represents the point group that is used for object tracking.",
+                "Each point in this group corresponds to a 3D point on the object that is tracked in the footage and used for solving the object's motion.",
+                "* |value|`\"MOCAP\"` - Represents the point group that is used for motion capture.",
+                "Each point in this group corresponds to a marker on the actor or object that is tracked in the footage and used for motion capture.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.createPGroup <wtrl://tde4.createPGroup>`",
+                "* |ref|`tde4.getPGroupType <wtrl://tde4.getPGroupType>`",
+                "* |ref|`tde4.setPGroupType <wtrl://tde4.setPGroupType>`"
+            ],
+            "doc_blocks": [
                 "Describes the type of a point group. Required by |func|`tde4.createPGroup`.",
                 "Possible values are:",
                 "* |value|`\"CAMERA\"` - Represents the point group that is used for camera solving.",
@@ -1663,12 +2026,36 @@
                 "* |ref|`tde4.getPointCalculated3DStatus <wtrl://tde4.getPointCalculated3DStatus>`",
                 "* |ref|`tde4.setPointCalculated3DStatus <wtrl://tde4.setPointCalculated3DStatus>`"
             ],
+            "doc_blocks": [
+                "Describes the status of a 3D point. Required by |func|`tde4.getPoint3DStatus`.",
+                "Possible values are:",
+                "* |value|`\"NOT_CALCULATED\"` - The point's 3D position has not been calculated yet. This is the initial status of a point when it is created.",
+                "* |value|`\"CALCULATED\"` - The point's 3D position has been fully calculated.",
+                "* |value|`\"TRIANGULATED\"` - The point's 3D position has been triangulated without",
+                "affecting the camera solve. This status can occur for points with low parallax.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointCalculated3DStatus <wtrl://tde4.getPointCalculated3DStatus>`",
+                "* |ref|`tde4.setPointCalculated3DStatus <wtrl://tde4.setPointCalculated3DStatus>`"
+            ],
             "annotation": "Literal['NOT_CALCULATED', 'CALCULATED', 'TRIANGULATED']",
             "doc_lines_kind": "type"
         },
         "tde4.PointCalcMode_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.setPointCalcMode`. This mode describes how the 3D position of a point is calculated.",
+                "Possible values are:",
+                "* |value|`\"CALC_OFF\"` - The point is not calculated.",
+                "* |value|`\"CALC_PASSIVE\"` - The point is calculated passively, i.e. it has no effect on the camera solve,",
+                "but is calculated based on the current camera parameters and other points.",
+                "* |value|`\"CALC_ACTIVE\"` - The point is calculated actively, i.e. it has an effect on the camera solve.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointCalcMode <wtrl://tde4.getPointCalcMode>`",
+                "* |ref|`tde4.setPointCalcMode <wtrl://tde4.setPointCalcMode>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.setPointCalcMode`. This mode describes how the 3D position of a point is calculated.",
                 "Possible values are:",
                 "* |value|`\"CALC_OFF\"` - The point is not calculated.",
@@ -1701,6 +2088,22 @@
                 "* |ref|`tde4.getPointStatus2DList <wtrl://tde4.getPointStatus2DList>`",
                 "* |ref|`tde4.setPointStatus2DList <wtrl://tde4.setPointStatus2DList>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.setPointStatus2DList`.",
+                "Possible values are:",
+                "* |value|`\"POINT_KEYFRAME\"`",
+                "* |value|`\"POINT_KEYFRAME_END\"`",
+                "* |value|`\"POINT_OBSOLETE\"`",
+                "* |value|`\"POINT_TRACKED\"`",
+                "* |value|`\"POINT_TRACKED_FW\"`",
+                "* |value|`\"POINT_TRACKED_BW\"`",
+                "* |value|`\"POINT_INTERPOLATED\"`",
+                "* |value|`\"POINT_UNDEFINED\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointStatus2DList <wtrl://tde4.getPointStatus2DList>`",
+                "* |ref|`tde4.setPointStatus2DList <wtrl://tde4.setPointStatus2DList>`"
+            ],
             "annotation": "Literal['POINT_KEYFRAME', 'POINT_KEYFRAME_END', 'POINT_OBSOLETE', 'POINT_TRACKED', 'POINT_TRACKED_FW', 'POINT_TRACKED_BW', 'POINT_INTERPOLATED', 'POINT_UNDEFINED']",
             "doc_lines_kind": "type"
         },
@@ -1716,12 +2119,33 @@
                 "* |ref|`tde4.getPointValidMode <wtrl://tde4.getPointValidMode>`",
                 "* |ref|`tde4.setPointValidMode <wtrl://tde4.setPointValidMode>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"POINT_VALID_INSIDE_FOV\"`",
+                "* |value|`\"POINT_VALID_INSIDE_FRAME\"`",
+                "* |value|`\"POINT_VALID_ALWAYS\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointValidMode <wtrl://tde4.getPointValidMode>`",
+                "* |ref|`tde4.setPointValidMode <wtrl://tde4.setPointValidMode>`"
+            ],
             "annotation": "Literal['POINT_VALID_INSIDE_FOV', 'POINT_VALID_INSIDE_FRAME', 'POINT_VALID_ALWAYS']",
             "doc_lines_kind": "type"
         },
         "tde4.PointWeightMode_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.setPointWeight`.",
+                "Possible values are:",
+                "* |value|`\"POINT_WEIGHT_STATIC\"`",
+                "* |value|`\"POINT_WEIGHT_AUTO\"`",
+                "* |value|`\"POINT_WEIGHT_DYNAMIC\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointWeightingMode <wtrl://tde4.getPointWeightingMode>`",
+                "* |ref|`tde4.setPointWeightingMode <wtrl://tde4.setPointWeightingMode>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.setPointWeight`.",
                 "Possible values are:",
                 "* |value|`\"POINT_WEIGHT_STATIC\"`",
@@ -1749,12 +2173,35 @@
                 "* |ref|`tde4.getCameraPosConstraintMode <wtrl://tde4.getCameraPosConstraintMode>`",
                 "* |ref|`tde4.setCameraPosConstraintMode <wtrl://tde4.setCameraPosConstraintMode>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"PCONSTR_NONE\"`",
+                "* |value|`\"PCONSTR_FIXED_CAMERA_POSITION\"`",
+                "* |value|`\"PCONSTR_PLANE\"`",
+                "* |value|`\"PCONSTR_LINE\"`",
+                "* |value|`\"PCONSTR_CIRCLE\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraPosConstraintMode <wtrl://tde4.getCameraPosConstraintMode>`",
+                "* |ref|`tde4.setCameraPosConstraintMode <wtrl://tde4.setCameraPosConstraintMode>`"
+            ],
             "annotation": "Literal['PCONSTR_NONE', 'PCONSTR_FIXED_CAMERA_POSITION', 'PCONSTR_PLANE', 'PCONSTR_LINE', 'PCONSTR_CIRCLE']",
             "doc_lines_kind": "type"
         },
         "tde4.PosConstrOrient_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"PCONSTR_ORIENT_NONE\"`",
+                "* |value|`\"PCONSTR_ORIENT_XY\"`",
+                "* |value|`\"PCONSTR_ORIENT_XZ\"`",
+                "* |value|`\"PCONSTR_ORIENT_YZ\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraPosConstraintOrientation <wtrl://tde4.getCameraPosConstraintOrientation>`",
+                "* |ref|`tde4.setCameraPosConstraintOrientation <wtrl://tde4.setCameraPosConstraintOrientation>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"PCONSTR_ORIENT_NONE\"`",
                 "* |value|`\"PCONSTR_ORIENT_XY\"`",
@@ -1783,12 +2230,41 @@
                 "* |ref|`tde4.getPGroupEditCurve <wtrl://tde4.getPGroupEditCurve>`",
                 "* |ref|`tde4.getPGroupEditCurveGlobalSpace <wtrl://tde4.getPGroupEditCurveGlobalSpace>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.getPGroupEditCurve`. Possible values are:",
+                "* |value|`\"TX_CURVE\"`",
+                "* |value|`\"TY_CURVE\"`",
+                "* |value|`\"TZ_CURVE\"`",
+                "* |value|`\"RX_CURVE\"`",
+                "* |value|`\"RY_CURVE\"`",
+                "* |value|`\"RZ_CURVE\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPGroupEditCurve <wtrl://tde4.getPGroupEditCurve>`",
+                "* |ref|`tde4.getPGroupEditCurveGlobalSpace <wtrl://tde4.getPGroupEditCurveGlobalSpace>`"
+            ],
             "annotation": "Literal['TX_CURVE', 'TY_CURVE', 'TZ_CURVE', 'RX_CURVE', 'RY_CURVE', 'RZ_CURVE']",
             "doc_lines_kind": "type"
         },
         "tde4.PostfilterMode_t": {
             "doc": {},
             "doc_lines": [
+                "Postfilter modes for camera paths. Required by |func|`tde4.setCameraPathPostfilterMode`. Possible values are:",
+                "* |value|`\"POSTFILTER_OFF\"` - No postfiltering is applied to the camera path.",
+                "* |value|`\"POSTFILTER_SMOOTHING\"` - A smoothing filter is applied to the camera path. Results are smooth but may deviate from the original path.",
+                "* |value|`\"POSTFILTER_SMOOTHING_FOURIER\"` - A combined smoothing and Fourier filter is applied to the camera path.",
+                "This filter can effectively reduce jitter while preserving the overall shape of the camera path, but may introduce some overshoot in certain cases.",
+                "* |value|`\"POSTFILTER_BUTTERWORTH\"` - A Butterworth filter is applied to the camera path. This filter",
+                "is particularly effective at reducing high-frequency jitter in the camera path while preserving",
+                "overall motion with little overshoot.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPGroupPostfilterMode <wtrl://tde4.getPGroupPostfilterMode>`",
+                "* |ref|`tde4.getPGroupPostfilterValue <wtrl://tde4.getPGroupPostfilterValue>`",
+                "* |ref|`tde4.setPGroupPostfilterMode <wtrl://tde4.setPGroupPostfilterMode>`",
+                "* |ref|`tde4.setPGroupPostfilterValue <wtrl://tde4.setPGroupPostfilterValue>`"
+            ],
+            "doc_blocks": [
                 "Postfilter modes for camera paths. Required by |func|`tde4.setCameraPathPostfilterMode`. Possible values are:",
                 "* |value|`\"POSTFILTER_OFF\"` - No postfiltering is applied to the camera path.",
                 "* |value|`\"POSTFILTER_SMOOTHING\"` - A smoothing filter is applied to the camera path. Results are smooth but may deviate from the original path.",
@@ -1823,12 +2299,37 @@
                 "Referenced by:",
                 "* |ref|`tde4.set3DPrimitiveRenderMode <wtrl://tde4.set3DPrimitiveRenderMode>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.set3DPrimitiveRenderMode`.",
+                "Possible values are:",
+                "* |value|`\"POINTS\"`",
+                "* |value|`\"LINES\"`",
+                "* |value|`\"LINE_STRIP\"`",
+                "* |value|`\"LINE_LOOP\"`",
+                "* |value|`\"POLYGON\"`",
+                "* |value|`\"TRIANGLE_FAN\"`",
+                "* |value|`\"TEXRECT\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.set3DPrimitiveRenderMode <wtrl://tde4.set3DPrimitiveRenderMode>`"
+            ],
             "annotation": "Literal['POINTS', 'LINES', 'LINE_STRIP', 'LINE_LOOP', 'POLYGON', 'TRIANGLE_FAN', 'TEXRECT']",
             "doc_lines_kind": "type"
         },
         "tde4.RefPatternMode_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"REF_PATTERN_PREVIOUS_FRAME\"`",
+                "* |value|`\"REF_PATTERN_PREVIOUS_KEYFRAME\"`",
+                "* |value|`\"REF_PATTERN_FIRST_KEYFRAME\"`",
+                "* |value|`\"REF_PATTERN_EXPLICIT_FRAME\"`",
+                "|",
+                "Referenced bygetPointReferencePatternMode <wtrl://tde4.getPointReferencePatternMode>`",
+                "* |ref|`tde4.:",
+                "* |ref|`tde4.setPointReferencePatternMode <wtrl://tde4.setPointReferencePatternMode>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"REF_PATTERN_PREVIOUS_FRAME\"`",
                 "* |value|`\"REF_PATTERN_PREVIOUS_KEYFRAME\"`",
@@ -1856,12 +2357,46 @@
                 "Referenced by:",
                 "* |ref|`tde4.isCustomRequesterPosted <wtrl://tde4.isCustomRequesterPosted>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.isCustomRequesterPosted`.",
+                "Describes where a custom requester is currently posted.",
+                "Possible values are:",
+                "* |value|`\"REQUESTER_UNPOSTED\"` requester is currently not posted.",
+                "* |value|`\"REQUESTER_POSTED_IN_WINDOW\"` requester is posted in its own non-modal window.",
+                "* |value|`\"REQUESTER_POSTED_IN_PANE_STRUCTURE\"` requester is embedded in a pane structure.",
+                "* |value|`\"REQUESTER_POSTED_IN_ATTRIBUTE_EDITOR\"` requester is embedded in the attribute editor.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.isCustomRequesterPosted <wtrl://tde4.isCustomRequesterPosted>`"
+            ],
             "annotation": "Literal['REQUESTER_UNPOSTED', 'REQUESTER_POSTED_IN_WINDOW', 'REQUESTER_POSTED_IN_PANE_STRUCTURE', 'REQUESTER_POSTED_IN_ATTRIBUTE_EDITOR']",
             "doc_lines_kind": "type"
         },
         "tde4.ScriptCallHint_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"CALL_COMMAND_LINE\"`",
+                "* |value|`\"CALL_WIDGET_CALLBACK\"`",
+                "* |value|`\"CALL_UPDATE_CALLBACK\"`",
+                "* |value|`\"CALL_CREATE_NEW_POINT_CALLBACK\"`",
+                "* |value|`\"CALL_GUI_CONTEXT_MENU\"`",
+                "* |value|`\"CALL_GUI_MENU\"`",
+                "* |value|`\"CALL_GUI_BUTTON\"`",
+                "* |value|`\"CALL_STARTUP\"`",
+                "* |value|`\"CALL_TIMER\"`",
+                "* |value|`\"CALL_ADJUSTMENT\"`",
+                "* |value|`\"CALL_GUI_CONFIG_MENU\"`",
+                "* |value|`\"CALL_OPEN_PROJECT_CALLBACK\"`",
+                "* |value|`\"CALL_QUIT_3DE_CALLBACK\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCurrentScriptCallHint <wtrl://tde4.getCurrentScriptCallHint>`",
+                "* |ref|`tde4.setCreateNewPointCallbackFunction <wtrl://tde4.setCreateNewPointCallbackFunction>`",
+                "* |ref|`tde4.setOpenProjectCallbackFunction <wtrl://tde4.setOpenProjectCallbackFunction>`",
+                "* |ref|`tde4.setQuit3DECallbackFunction <wtrl://tde4.setQuit3DECallbackFunction>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"CALL_COMMAND_LINE\"`",
                 "* |value|`\"CALL_WIDGET_CALLBACK\"`",
@@ -1902,6 +2437,20 @@
                 "* |value|`\"3DE4.script.gui.attribute_editor\"` - If set to |value|`\"true\"`, the script is embedded in the attribute editor.",
                 "* |value|`\"3DE4.script.gui.attribute_editor_pos\"` - Specifies the position of the script in the attribute editor."
             ],
+            "doc_blocks": [
+                "Literal type that represents tag keys supported in script headers:",
+                "* |value|`\"3DE4.script.name\"` - Human-readable script name shown in 3DE4 GUI menus.",
+                "* |value|`\"3DE4.script.addlabel\"` - Additional label text that provides more context for invocation. The active label can be queried via |func|`tde4.getLastScriptMenuLabel`.",
+                "* |value|`\"3DE4.script.version\"` - Version string shown in 3DE4 GUI next to the script name.",
+                "* |value|`\"3DE4.script.gui\"` - GUI path for the script.",
+                "* |value|`\"3DE4.script.gui.button\"` - Button configuration for the script.",
+                "* |value|`\"3DE4.script.comment\"` - Comment for the script.",
+                "* |value|`\"3DE4.script.hide\"` - If set to |value|`\"true\"`, the script does not appear in 3DE4 GUI menus.",
+                "* |value|`\"3DE4.script.startup\"` - If set to |value|`\"true\"`, 3DE4 executes the script during startup.",
+                "* |value|`\"3DE4.script.gui.config_menus\"` - If set to |value|`\"true\"`, the script is listed in configuration menus.",
+                "* |value|`\"3DE4.script.gui.attribute_editor\"` - If set to |value|`\"true\"`, the script is embedded in the attribute editor.",
+                "* |value|`\"3DE4.script.gui.attribute_editor_pos\"` - Specifies the position of the script in the attribute editor."
+            ],
             "annotation": "Literal['3DE4.script.name', '3DE4.script.addlabel', '3DE4.script.version', '3DE4.script.gui', '3DE4.script.gui.button', '3DE4.script.comment', '3DE4.script.hide', '3DE4.script.startup', '3DE4.script.gui.config_menus', '3DE4.script.gui.attribute_editor', '3DE4.script.gui.attribute_editor_pos']",
             "doc_lines_kind": "type"
         },
@@ -1910,12 +2459,19 @@
             "doc_lines": [
                 "|type|`Literal[\"true\", \"false\"]`."
             ],
+            "doc_blocks": [
+                "|type|`Literal[\"true\", \"false\"]`."
+            ],
             "annotation": "Literal['true', 'false']",
             "doc_lines_kind": "type"
         },
         "tde4.Script_Name_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`str` for |value|`3DE4.script.name`.",
+                "Human-readable script name shown in 3DE4 GUI menus."
+            ],
+            "doc_blocks": [
                 "|type|`str` for |value|`3DE4.script.name`.",
                 "Human-readable script name shown in 3DE4 GUI menus."
             ],
@@ -1929,12 +2485,21 @@
                 "Additional label text that provides more context for invocation.",
                 "The active label can be queried via |func|`tde4.getLastScriptMenuLabel`."
             ],
+            "doc_blocks": [
+                "|type|`str` for |value|`3DE4.script.addlabel`.",
+                "Additional label text that provides more context for invocation.",
+                "The active label can be queried via |func|`tde4.getLastScriptMenuLabel`."
+            ],
             "annotation": "str",
             "doc_lines_kind": "type"
         },
         "tde4.Script_Version_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`str` for |value|`3DE4.script.version`.",
+                "Version string shown in 3DE4 GUI next to the script name."
+            ],
+            "doc_blocks": [
                 "|type|`str` for |value|`3DE4.script.version`.",
                 "Version string shown in 3DE4 GUI next to the script name."
             ],
@@ -1947,6 +2512,10 @@
                 "|type|`str` for |value|`3DE4.script.comment`.",
                 "This tag may appear multiple times; values are concatenated with newlines."
             ],
+            "doc_blocks": [
+                "|type|`str` for |value|`3DE4.script.comment`.",
+                "This tag may appear multiple times; values are concatenated with newlines."
+            ],
             "annotation": "str",
             "doc_lines_kind": "type"
         },
@@ -1955,12 +2524,18 @@
             "doc_lines": [
                 "Predefined top-level GUI roots, for example |value|`\"Main Window\"` or |value|`\"Curve Editor\"`."
             ],
+            "doc_blocks": [
+                "Predefined top-level GUI roots, for example |value|`\"Main Window\"` or |value|`\"Curve Editor\"`."
+            ],
             "annotation": "Literal['Main Window', 'Object Browser', 'Overview Controls', 'Manual Tracking Controls', 'Distortion Edit Controls', 'Autotracking Controls', 'Lineup Controls', 'Orientation Controls', 'Timeline Editor', 'Curve Editor', 'Deviation Browser']",
             "doc_lines_kind": "type"
         },
         "tde4.Script_GUI_PredefinedPath_t": {
             "doc": {},
             "doc_lines": [
+                "Known predefined GUI menu paths, collected from bundled 3DE4 scripts."
+            ],
+            "doc_blocks": [
                 "Known predefined GUI menu paths, collected from bundled 3DE4 scripts."
             ],
             "annotation": "Literal['Autotracking Controls::Edit', 'Autotracking Controls::Edit:: Clipboard', 'Autotracking Controls::Edit::Transform Masks', 'Curve Editor::Calc', 'Curve Editor::Calc::3D Rot/Pos Curves', 'Curve Editor::Edit', 'Curve Editor::Edit::File', 'Deviation Browser::Deviation Browser', 'Deviation Browser::Edit', 'Deviation Browser::Find', 'Distortion Edit Controls::Calc', 'Distortion Edit Controls::Edit', 'Lineup Controls::Calc', 'Lineup Controls::Edit', 'Lineup Controls::Edit::Nudge Tool', 'Lineup Controls::View', 'Main Window::3DE4::3DE Ascii', 'Main Window::3DE4::Export Project', 'Main Window::3DE4::File::Export', 'Main Window::3DE4::File::Import', 'Main Window::3DE::File::Import', 'Main Window::Adjustment', 'Main Window::Calc', 'Main Window::Playback', 'Main Window::Python', 'Manual Tracking Controls::Edit', 'Manual Tracking Controls::Edit::Deform Track', 'Manual Tracking Controls::Edit::Insert Track', 'Manual Tracking Controls::Edit::Lock 2D Curve', 'Manual Tracking Controls::Edit::Nudge Tool', 'Manual Tracking Controls::Tracking', 'Manual Tracking Controls::View', 'Object Browser::Context Menu 3D Model', 'Object Browser::Context Menu 3D Model::Add New', 'Object Browser::Context Menu 3D Models::Add New', 'Object Browser::Context Menu Camera', 'Object Browser::Context Menu Constraint', 'Object Browser::Context Menu Constraints', 'Object Browser::Context Menu Geo Object', 'Object Browser::Context Menu Geo Objects', 'Object Browser::Context Menu Lens', 'Object Browser::Context Menu Lenses', 'Object Browser::Context Menu PGroup', 'Object Browser::Context Menu PGroup::Add New', 'Object Browser::Context Menu Point', 'Object Browser::Context Menu Points', 'Object Browser::Context Menu Reference Camera', 'Object Browser::Context Menu Set', 'Object Browser::Edit', 'Object Browser::View', 'Orientation Controls::3D Models', 'Orientation Controls::3D Models::Create', 'Orientation Controls::Constraints', 'Orientation Controls::Edit', 'Orientation Controls::Edit::Align Multiple Points', 'Orientation Controls::Geo', 'Orientation Controls::Geo::Create', 'Orientation Controls::View', 'Overview Controls::Render', 'Timeline Editor::Edit']",
@@ -1972,12 +2547,20 @@
                 "|type|`Script_GUI_PredefinedPath_t | str`.",
                 "Accepts predefined paths and custom menu paths."
             ],
+            "doc_blocks": [
+                "|type|`Script_GUI_PredefinedPath_t | str`.",
+                "Accepts predefined paths and custom menu paths."
+            ],
             "annotation": "Literal['Autotracking Controls::Edit', 'Autotracking Controls::Edit:: Clipboard', 'Autotracking Controls::Edit::Transform Masks', 'Curve Editor::Calc', 'Curve Editor::Calc::3D Rot/Pos Curves', 'Curve Editor::Edit', 'Curve Editor::Edit::File', 'Deviation Browser::Deviation Browser', 'Deviation Browser::Edit', 'Deviation Browser::Find', 'Distortion Edit Controls::Calc', 'Distortion Edit Controls::Edit', 'Lineup Controls::Calc', 'Lineup Controls::Edit', 'Lineup Controls::Edit::Nudge Tool', 'Lineup Controls::View', 'Main Window::3DE4::3DE Ascii', 'Main Window::3DE4::Export Project', 'Main Window::3DE4::File::Export', 'Main Window::3DE4::File::Import', 'Main Window::3DE::File::Import', 'Main Window::Adjustment', 'Main Window::Calc', 'Main Window::Playback', 'Main Window::Python', 'Manual Tracking Controls::Edit', 'Manual Tracking Controls::Edit::Deform Track', 'Manual Tracking Controls::Edit::Insert Track', 'Manual Tracking Controls::Edit::Lock 2D Curve', 'Manual Tracking Controls::Edit::Nudge Tool', 'Manual Tracking Controls::Tracking', 'Manual Tracking Controls::View', 'Object Browser::Context Menu 3D Model', 'Object Browser::Context Menu 3D Model::Add New', 'Object Browser::Context Menu 3D Models::Add New', 'Object Browser::Context Menu Camera', 'Object Browser::Context Menu Constraint', 'Object Browser::Context Menu Constraints', 'Object Browser::Context Menu Geo Object', 'Object Browser::Context Menu Geo Objects', 'Object Browser::Context Menu Lens', 'Object Browser::Context Menu Lenses', 'Object Browser::Context Menu PGroup', 'Object Browser::Context Menu PGroup::Add New', 'Object Browser::Context Menu Point', 'Object Browser::Context Menu Points', 'Object Browser::Context Menu Reference Camera', 'Object Browser::Context Menu Set', 'Object Browser::Edit', 'Object Browser::View', 'Orientation Controls::3D Models', 'Orientation Controls::3D Models::Create', 'Orientation Controls::Constraints', 'Orientation Controls::Edit', 'Orientation Controls::Edit::Align Multiple Points', 'Orientation Controls::Geo', 'Orientation Controls::Geo::Create', 'Orientation Controls::View', 'Overview Controls::Render', 'Timeline Editor::Edit'] | str",
             "doc_lines_kind": "type"
         },
         "tde4.Script_GUI_Button_Align_t": {
             "doc": {},
             "doc_lines": [
+                "Allowed alignment literals for button-form A:",
+                "* |value|`\"align-bottom-left\"`, |value|`\"align-bottom-right\"`, |value|`\"align-top-left\"`, |value|`\"align-top-right\"`."
+            ],
+            "doc_blocks": [
                 "Allowed alignment literals for button-form A:",
                 "* |value|`\"align-bottom-left\"`, |value|`\"align-bottom-right\"`, |value|`\"align-top-left\"`, |value|`\"align-top-right\"`."
             ],
@@ -1992,12 +2575,21 @@
                 "* |value|`\"offset-top-left\"`, |value|`\"offset-bottom-left\"`,",
                 "* |value|`\"offset-top-right\"`, |value|`\"offset-bottom-right\"`."
             ],
+            "doc_blocks": [
+                "Allowed offset-alignment literals for button-form B:",
+                "* |value|`\"offset-top-center\"`, |value|`\"offset-bottom-center\"`,",
+                "* |value|`\"offset-top-left\"`, |value|`\"offset-bottom-left\"`,",
+                "* |value|`\"offset-top-right\"`, |value|`\"offset-bottom-right\"`."
+            ],
             "annotation": "Literal['offset-top-center', 'offset-bottom-center', 'offset-top-left', 'offset-bottom-left', 'offset-top-right', 'offset-bottom-right']",
             "doc_lines_kind": "type"
         },
         "tde4.Script_GUI_Button_A_t": {
             "doc": {},
             "doc_lines": [
+                "Button tag tuple form A: |type|`tuple[str, Script_GUI_Button_Align_t, int, int]`."
+            ],
+            "doc_blocks": [
                 "Button tag tuple form A: |type|`tuple[str, Script_GUI_Button_Align_t, int, int]`."
             ],
             "annotation": "tuple[str, Literal['align-bottom-left', 'align-bottom-right', 'align-top-left', 'align-top-right'], int, int]",
@@ -2008,6 +2600,9 @@
             "doc_lines": [
                 "Button tag tuple form B: |type|`tuple[str, Script_GUI_Button_Offset_t, int, int, int, int]`."
             ],
+            "doc_blocks": [
+                "Button tag tuple form B: |type|`tuple[str, Script_GUI_Button_Offset_t, int, int, int, int]`."
+            ],
             "annotation": "tuple[str, Literal['offset-top-center', 'offset-bottom-center', 'offset-top-left', 'offset-bottom-left', 'offset-top-right', 'offset-bottom-right'], int, int, int, int]",
             "doc_lines_kind": "type"
         },
@@ -2016,12 +2611,20 @@
             "doc_lines": [
                 "|type|`Script_GUI_Button_A_t | Script_GUI_Button_B_t | str`."
             ],
+            "doc_blocks": [
+                "|type|`Script_GUI_Button_A_t | Script_GUI_Button_B_t | str`."
+            ],
             "annotation": "tuple[str, Literal['align-bottom-left', 'align-bottom-right', 'align-top-left', 'align-top-right'], int, int] | tuple[str, Literal['offset-top-center', 'offset-bottom-center', 'offset-top-left', 'offset-bottom-left', 'offset-top-right', 'offset-bottom-right'], int, int, int, int] | str",
             "doc_lines_kind": "type"
         },
         "tde4.Script_Hide_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`Script_Bool_t` for |value|`3DE4.script.hide`.",
+                "If set to |value|`\"true\"`, the script does not appear in 3DE4 GUI menus,",
+                "but it can still be called from other scripts or the command line."
+            ],
+            "doc_blocks": [
                 "|type|`Script_Bool_t` for |value|`3DE4.script.hide`.",
                 "If set to |value|`\"true\"`, the script does not appear in 3DE4 GUI menus,",
                 "but it can still be called from other scripts or the command line."
@@ -2035,12 +2638,21 @@
                 "|type|`Script_Bool_t` for |value|`3DE4.script.startup`.",
                 "If set to |value|`\"true\"`, 3DE4 executes the script during startup."
             ],
+            "doc_blocks": [
+                "|type|`Script_Bool_t` for |value|`3DE4.script.startup`.",
+                "If set to |value|`\"true\"`, 3DE4 executes the script during startup."
+            ],
             "annotation": "Literal['true', 'false']",
             "doc_lines_kind": "type"
         },
         "tde4.Script_GUI_Config_Menus_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`Script_Bool_t` for |value|`3DE4.script.gui.config_menus`.",
+                "If set to |value|`\"true\"`, the script is listed in configuration menus",
+                "(when it is not hidden via |value|`3DE4.script.hide`)."
+            ],
+            "doc_blocks": [
                 "|type|`Script_Bool_t` for |value|`3DE4.script.gui.config_menus`.",
                 "If set to |value|`\"true\"`, the script is listed in configuration menus",
                 "(when it is not hidden via |value|`3DE4.script.hide`)."
@@ -2053,6 +2665,9 @@
             "doc_lines": [
                 "Attribute-editor tab label; currently observed as |value|`\"Camera\"` plus custom labels."
             ],
+            "doc_blocks": [
+                "Attribute-editor tab label; currently observed as |value|`\"Camera\"` plus custom labels."
+            ],
             "annotation": "Literal['Camera'] | str",
             "doc_lines_kind": "type"
         },
@@ -2061,12 +2676,30 @@
             "doc_lines": [
                 "|type|`int` position for |value|`3DE4.script.gui.attribute_editor_pos`."
             ],
+            "doc_blocks": [
+                "|type|`int` position for |value|`3DE4.script.gui.attribute_editor_pos`."
+            ],
             "annotation": "int",
             "doc_lines_kind": "type"
         },
         "tde4.PointStatus2D_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.setPointStatus2D`.",
+                "Describes the tracking status of a 2D point.",
+                "Possible values are:",
+                "* |value|`\"POINT_KEYFRAME\"` - The point is a keyframe, i.e. it is manually tracked and serves as a reference for interpolation.",
+                "* |value|`\"POINT_KEYFRAME_END\"` - The point is a keyframe that marks the end of a tracking sequence.",
+                "It is manually tracked and serves as a reference for interpolation, but also indicates that the tracking sequence ends at this point.",
+                "* |value|`\"POINT_OBSOLETE\"` - The point is obsolete because tracking parameters such as the search region have changed since the point was last tracked.",
+                "The point needs to be re-tracked to get an updated position.",
+                "* |value|`\"POINT_TRACKED\"` - The point is tracked.",
+                "* |value|`\"POINT_INTERPOLATED\"` - The point's position is interpolated based on surrounding keyframes.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.setPointStatus2D <wtrl://tde4.setPointStatus2D>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.setPointStatus2D`.",
                 "Describes the tracking status of a 2D point.",
                 "Possible values are:",
@@ -2100,12 +2733,38 @@
                 "Referenced by:",
                 "* |ref|`tde4.getPointStatus2D <wtrl://tde4.getPointStatus2D>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.getPointStatus2DWithUndef`.",
+                "This type describes the tracking status of a 2D point, similar to |type|`PointStatus2D_t`,",
+                "with an additional undefined status. Possible values are:",
+                "* |value|`\"POINT_KEYFRAME\"`",
+                "* |value|`\"POINT_KEYFRAME_END\"`",
+                "* |value|`\"POINT_OBSOLETE\"`",
+                "* |value|`\"POINT_TRACKED\"`",
+                "* |value|`\"POINT_INTERPOLATED\"`",
+                "* |value|`\"POINT_UNDEFINED\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointStatus2D <wtrl://tde4.getPointStatus2D>`"
+            ],
             "annotation": "Literal['POINT_KEYFRAME', 'POINT_KEYFRAME_END', 'POINT_OBSOLETE', 'POINT_TRACKED', 'POINT_INTERPOLATED', 'POINT_UNDEFINED']",
             "doc_lines_kind": "type"
         },
         "tde4.StereoOrientation_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.setCameraStereoOrientation`.",
+                "Describes the orientation of the stereo camera setup,",
+                "i.e. which camera is on the left and which camera is on the right.",
+                "Possible values are:",
+                "* |value|`\"STEREO_LEFT\"`",
+                "* |value|`\"STEREO_RIGHT\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraStereoOrientation <wtrl://tde4.getCameraStereoOrientation>`",
+                "* |ref|`tde4.setCameraStereoOrientation <wtrl://tde4.setCameraStereoOrientation>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.setCameraStereoOrientation`.",
                 "Describes the orientation of the stereo camera setup,",
                 "i.e. which camera is on the left and which camera is on the right.",
@@ -2131,12 +2790,33 @@
                 "* |ref|`tde4.getCameraStereoInterocular <wtrl://tde4.getCameraStereoInterocular>`",
                 "* |ref|`tde4.setCameraStereoInterocular <wtrl://tde4.setCameraStereoInterocular>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"STEREO_IO_STATIC\"` - The interocular distance is constant and does not change over time.",
+                "* |value|`\"STEREO_IO_DYNAMIC\"` - The interocular distance is dynamic and explicitly time-dependent.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraStereoInterocular <wtrl://tde4.getCameraStereoInterocular>`",
+                "* |ref|`tde4.setCameraStereoInterocular <wtrl://tde4.setCameraStereoInterocular>`"
+            ],
             "annotation": "Literal['STEREO_IO_STATIC', 'STEREO_IO_DYNAMIC']",
             "doc_lines_kind": "type"
         },
         "tde4.StereoMode_t": {
             "doc": {},
             "doc_lines": [
+                "Describes the stereo mode of a camera. Required by |func|`tde4.setCameraStereoMode`.",
+                "The primary camera path is solved first and the secondary camera path is solved",
+                "afterwards based on the primary camera path. Possible values are:",
+                "* |value|`\"STEREO_OFF\"` - The camera is not in stereo mode.",
+                "* |value|`\"STEREO_PRIMARY\"` - The camera is the primary camera in a stereo setup.",
+                "* |value|`\"STEREO_SECONDARY\"` - The camera is the secondary camera in a stereo setup.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraStereoMode <wtrl://tde4.getCameraStereoMode>`",
+                "* |ref|`tde4.setCameraStereoMode <wtrl://tde4.setCameraStereoMode>`"
+            ],
+            "doc_blocks": [
                 "Describes the stereo mode of a camera. Required by |func|`tde4.setCameraStereoMode`.",
                 "The primary camera path is solved first and the secondary camera path is solved",
                 "afterwards based on the primary camera path. Possible values are:",
@@ -2169,6 +2849,22 @@
                 "* |ref|`tde4.getPointSurveyMode <wtrl://tde4.getPointSurveyMode>`",
                 "* |ref|`tde4.setPointSurveyMode <wtrl://tde4.setPointSurveyMode>`"
             ],
+            "doc_blocks": [
+                "This type describes whether or not a point is surveyed, and if so,",
+                "how its surveyed position is interpreted during camera solving.",
+                "Possible values are:",
+                "* |value|`\"SURVEY_FREE\"` - The point position is not pre-defined and is estimated during camera solving.",
+                "* |value|`\"SURVEY_APPROX\"` - The point position is approximately known and is used to guide the camera solving process.",
+                "* |value|`\"SURVEY_EXACT\"` - The point position is exactly known and is used as a fixed reference during camera solving.",
+                "* |value|`\"SURVEY_LINEUP\"` - The point has a 3D position and is used for lineup purposes; it is not used for camera solving.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.calcMatchFrame <wtrl://tde4.calcMatchFrame>`",
+                "* |ref|`tde4.calcMatchFramePosition3DOnly <wtrl://tde4.calcMatchFramePosition3DOnly>`",
+                "* |ref|`tde4.calcMatchFrameRotation3DOnly <wtrl://tde4.calcMatchFrameRotation3DOnly>`",
+                "* |ref|`tde4.getPointSurveyMode <wtrl://tde4.getPointSurveyMode>`",
+                "* |ref|`tde4.setPointSurveyMode <wtrl://tde4.setPointSurveyMode>`"
+            ],
             "annotation": "Literal['SURVEY_FREE', 'SURVEY_APPROX', 'SURVEY_EXACT', 'SURVEY_LINEUP']",
             "doc_lines_kind": "type"
         },
@@ -2184,12 +2880,32 @@
                 "* |ref|`tde4.getCameraSyncConstraints <wtrl://tde4.getCameraSyncConstraints>`",
                 "* |ref|`tde4.setCameraSyncConstraints <wtrl://tde4.setCameraSyncConstraints>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"SYNC_CONSTR_NONE\"`",
+                "* |value|`\"SYNC_CONSTR_POS_FIXED\"`",
+                "* |value|`\"SYNC_CONSTR_ROT_POS_FIXED\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraSyncConstraints <wtrl://tde4.getCameraSyncConstraints>`",
+                "* |ref|`tde4.setCameraSyncConstraints <wtrl://tde4.setCameraSyncConstraints>`"
+            ],
             "annotation": "Literal['SYNC_CONSTR_NONE', 'SYNC_CONSTR_POS_FIXED', 'SYNC_CONSTR_ROT_POS_FIXED']",
             "doc_lines_kind": "type"
         },
         "tde4.SyncMode_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"SYNC_OFF\"`",
+                "* |value|`\"SYNC_PRIMARY\"`",
+                "* |value|`\"SYNC_SECONDARY\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getCameraSyncMode <wtrl://tde4.getCameraSyncMode>`",
+                "* |ref|`tde4.setCameraSyncMode <wtrl://tde4.setCameraSyncMode>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"SYNC_OFF\"`",
                 "* |value|`\"SYNC_PRIMARY\"`",
@@ -2219,12 +2935,37 @@
                 "* |ref|`tde4.set3DModelTextureMapMode <wtrl://tde4.set3DModelTextureMapMode>`",
                 "* |ref|`tde4.set3DModelUVTextureMap <wtrl://tde4.set3DModelUVTextureMap>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.set3DModelPerVertexUVMode`.",
+                "Possible values are:",
+                "* |value|`\"TEXMAP_NONE\"`",
+                "* |value|`\"TEXMAP_PROJECTION\"`",
+                "* |value|`\"TEXMAP_UV\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.get3DModelMapFootageFlag <wtrl://tde4.get3DModelMapFootageFlag>`",
+                "* |ref|`tde4.get3DModelTextureMapMode <wtrl://tde4.get3DModelTextureMapMode>`",
+                "* |ref|`tde4.get3DModelUVTextureMap <wtrl://tde4.get3DModelUVTextureMap>`",
+                "* |ref|`tde4.set3DModelMapFootageFlag <wtrl://tde4.set3DModelMapFootageFlag>`",
+                "* |ref|`tde4.set3DModelTextureMapMode <wtrl://tde4.set3DModelTextureMapMode>`",
+                "* |ref|`tde4.set3DModelUVTextureMap <wtrl://tde4.set3DModelUVTextureMap>`"
+            ],
             "annotation": "Literal['TEXMAP_NONE', 'TEXMAP_PROJECTION', 'TEXMAP_UV']",
             "doc_lines_kind": "type"
         },
         "tde4.TrackEngineTransformType_t": {
             "doc": {},
             "doc_lines": [
+                "Required by |func|`tde4.runTrackEngineProcedure`.",
+                "Possible values are:",
+                "* |value|`\"TRACK_ENGINE_USE_DEFAULT_TRANSFORM\"`",
+                "* |value|`\"TRACK_ENGINE_USE_CUSTOM_TRANSFORM\"`",
+                "* |value|`\"TRACK_ENGINE_CALC_TRANSFORM_FROM_SCRATCH\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.runTrackEngineProcedure <wtrl://tde4.runTrackEngineProcedure>`"
+            ],
+            "doc_blocks": [
                 "Required by |func|`tde4.runTrackEngineProcedure`.",
                 "Possible values are:",
                 "* |value|`\"TRACK_ENGINE_USE_DEFAULT_TRANSFORM\"`",
@@ -2249,12 +2990,37 @@
                 "* |ref|`tde4.getPointTrackingDirection <wtrl://tde4.getPointTrackingDirection>`",
                 "* |ref|`tde4.setPointTrackingDirection <wtrl://tde4.setPointTrackingDirection>`"
             ],
+            "doc_blocks": [
+                "Possible values are:",
+                "* |value|`\"TRACKING_FW\"`",
+                "* |value|`\"TRACKING_BW\"`",
+                "* |value|`\"TRACKING_FW_BW\"`",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointTrackingDirection <wtrl://tde4.getPointTrackingDirection>`",
+                "* |ref|`tde4.setPointTrackingDirection <wtrl://tde4.setPointTrackingDirection>`"
+            ],
             "annotation": "Literal['TRACKING_FW', 'TRACKING_BW', 'TRACKING_FW_BW']",
             "doc_lines_kind": "type"
         },
         "tde4.TrackingMode_t": {
             "doc": {},
             "doc_lines": [
+                "Possible values are:",
+                "* |value|`\"TRACKING_PATTERN\"` - Track a generic pattern.",
+                "* |value|`\"TRACKING_MARKER\"` - Track a marker, i.e. an object with two well-defined color zones,",
+                "such as a circular marker with a ring in one color and an inner circle in another color.",
+                "Other shapes with similar color zoning can also be tracked as markers, as long as it is possible",
+                "to estimate a center position based on the color zoning. Image_controls can be used to enhance",
+                "the color zoning of markers and improve tracking stability.",
+                "* |value|`\"TRACKING_CORNER\"` - Deprecated.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.getPointTrackingMode <wtrl://tde4.getPointTrackingMode>`",
+                "* |ref|`tde4.setPointTrackingMode <wtrl://tde4.setPointTrackingMode>`",
+                "* |ref|`tde4.setTrackEngineMode <wtrl://tde4.setTrackEngineMode>`"
+            ],
+            "doc_blocks": [
                 "Possible values are:",
                 "* |value|`\"TRACKING_PATTERN\"` - Track a generic pattern.",
                 "* |value|`\"TRACKING_MARKER\"` - Track a marker, i.e. an object with two well-defined color zones,",
@@ -2294,6 +3060,26 @@
                 "* |ref|`tde4.setWidgetOffsets <wtrl://tde4.setWidgetOffsets>`",
                 "* |ref|`tde4.setWidgetSize <wtrl://tde4.setWidgetSize>`"
             ],
+            "doc_blocks": [
+                "This type is used by multiple functions, e.g. |func|`tde4.createCustomRequester`, |func|`tde4.setWidgetLinks`, and |func|`tde4.setWidgetOffsets`.",
+                "It describes how a widget is attached to its parent widget, window, or another widget.",
+                "Offsets and percentage positions are interpreted in |term|`GUI_coordinates`. Possible values are:",
+                "* |value|`\"ATTACH_WIDGET\"` - Attach to the specified widget. |func|`tde4.setWidgetOffsets` expects an offset in pixels from the specified widget.",
+                "* |value|`\"ATTACH_OPPOSITE_WIDGET\"` - Attach to the opposite side of the specified widget. |func|`tde4.setWidgetOffsets` expects an offset in pixels from the opposite side of the specified widget.",
+                "* |value|`\"ATTACH_WINDOW\"` - Attach to the parent window. |func|`tde4.setWidgetOffsets` expects an offset in pixels from the parent window.",
+                "* |value|`\"ATTACH_OPPOSITE_WINDOW\"` - Attach to the opposite side of the parent window. |func|`tde4.setWidgetOffsets` expects an offset in pixels from the opposite side of the parent window.",
+                "* |value|`\"ATTACH_POSITION\"` - Specify the position in percentage relative to the parent.",
+                "If this mode is used, the position is determined by the offsets set by |func|`tde4.setWidgetOffsets`",
+                "and is interpreted as percentage of the parent widget or window's size along the corresponding GUI axis, rather than absolute pixel offsets.",
+                "* |value|`\"ATTACH_NONE\"` - Do not attach. Missing positions are computed based on the current position and default size of the widget.",
+                "* |value|`\"ATTACH_AS_IS\"` - Keep the current attachment. This allows to modify some of the widget's attachments while keeping the others unchanged.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.setWidgetAttachModes <wtrl://tde4.setWidgetAttachModes>`",
+                "* |ref|`tde4.setWidgetLinks <wtrl://tde4.setWidgetLinks>`",
+                "* |ref|`tde4.setWidgetOffsets <wtrl://tde4.setWidgetOffsets>`",
+                "* |ref|`tde4.setWidgetSize <wtrl://tde4.setWidgetSize>`"
+            ],
             "annotation": "Literal['ATTACH_WIDGET', 'ATTACH_OPPOSITE_WIDGET', 'ATTACH_WINDOW', 'ATTACH_OPPOSITE_WINDOW', 'ATTACH_POSITION', 'ATTACH_NONE', 'ATTACH_AS_IS']",
             "doc_lines_kind": "type"
         },
@@ -2311,12 +3097,37 @@
                 "Referenced by:",
                 "* |ref|`tde4.addLabelWidget <wtrl://tde4.addLabelWidget>`"
             ],
+            "doc_blocks": [
+                "Required by |func|`tde4.addLabelWidget` and |func|`tde4.setWidgetLabelAlignment`.",
+                "This type defines horizontal text alignment for label widgets.",
+                "Possible values are:",
+                "* |value|`\"ALIGN_LABEL_LEFT\"` - Align label text to the left.",
+                "* |value|`\"ALIGN_LABEL_CENTER\"` - Center label text horizontally.",
+                "* |value|`\"ALIGN_LABEL_RIGHT\"` - Align label text to the right.",
+                "Members: |value|`BUTTON_DOWN`, |value|`BUTTON_UP`, |value|`DCLICK`, |value|`MOTION`, |value|`PASSIVE_MOTION`, |value|`KEYPRESS`, |value|`WHEEL`.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.addLabelWidget <wtrl://tde4.addLabelWidget>`"
+            ],
             "annotation": "Literal['ALIGN_LABEL_LEFT', 'ALIGN_LABEL_CENTER', 'ALIGN_LABEL_RIGHT']",
             "doc_lines_kind": "type"
         },
         "tde4.WidgetCallbackFunction_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`Callable[[RequesterID_t, WidgetName_t, WidgetCallbackActionEnum], None]` - Standard widget callback function type. The callback receives the requester ID, widget name,",
+                "and a high-level widget action code.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.WidgetCallbackActionEnum <wtrl://tde4.WidgetCallbackActionEnum>`",
+                "* |ref|`tde4.WidgetCallbackModKeysEnum <wtrl://tde4.WidgetCallbackModKeysEnum>`",
+                "* |ref|`tde4.WidgetCallbackRawEventEnum <wtrl://tde4.WidgetCallbackRawEventEnum>`",
+                "* |ref|`tde4.getWidgetCallbackFunction <wtrl://tde4.getWidgetCallbackFunction>`",
+                "* |ref|`tde4.getWidgetSensitiveFlag <wtrl://tde4.getWidgetSensitiveFlag>`",
+                "* |ref|`tde4.setWidgetCallbackFunction <wtrl://tde4.setWidgetCallbackFunction>`",
+                "* |ref|`tde4.setWidgetSensitiveFlag <wtrl://tde4.setWidgetSensitiveFlag>`"
+            ],
+            "doc_blocks": [
                 "|type|`Callable[[RequesterID_t, WidgetName_t, WidgetCallbackActionEnum], None]` - Standard widget callback function type. The callback receives the requester ID, widget name,",
                 "and a high-level widget action code.",
                 "|",
@@ -2347,12 +3158,31 @@
                 "* |ref|`tde4.setWidgetCallbackFunction <wtrl://tde4.setWidgetCallbackFunction>`",
                 "* |ref|`tde4.setWidgetSensitiveFlag <wtrl://tde4.setWidgetSensitiveFlag>`"
             ],
+            "doc_blocks": [
+                "|type|`Callable[[RequesterID_t, WidgetName_t, int, int, WidgetCallbackRawEventEnum, WidgetCallbackModKeysEnum, int], None]` - Raw event callback function type for widgets. The callback receives the requester ID, widget name, mouse position |var|`(x, y)`,",
+                "raw event type, modifier keys, and an event-dependent raw payload value.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.WidgetCallbackActionEnum <wtrl://tde4.WidgetCallbackActionEnum>`",
+                "* |ref|`tde4.WidgetCallbackModKeysEnum <wtrl://tde4.WidgetCallbackModKeysEnum>`",
+                "* |ref|`tde4.WidgetCallbackRawEventEnum <wtrl://tde4.WidgetCallbackRawEventEnum>`",
+                "* |ref|`tde4.getWidgetCallbackFunction <wtrl://tde4.getWidgetCallbackFunction>`",
+                "* |ref|`tde4.getWidgetSensitiveFlag <wtrl://tde4.getWidgetSensitiveFlag>`",
+                "* |ref|`tde4.setWidgetCallbackFunction <wtrl://tde4.setWidgetCallbackFunction>`",
+                "* |ref|`tde4.setWidgetSensitiveFlag <wtrl://tde4.setWidgetSensitiveFlag>`"
+            ],
             "annotation": "Callable[[str, str, int, int, tde4.WidgetCallbackRawEventEnum, tde4.WidgetCallbackModKeysEnum, int], NoneType]",
             "doc_lines_kind": "type"
         },
         "tde4.WidgetShortcutOpcode_t": {
             "doc": {},
             "doc_lines": [
+                "|type|`int | WidgetShortcutOpcodeEnum` - numeric opcode used by |func|`tde4.setWidgetShortcut`.",
+                "|",
+                "Referenced by:",
+                "* |ref|`tde4.setWidgetShortcut <wtrl://tde4.setWidgetShortcut>`"
+            ],
+            "doc_blocks": [
                 "|type|`int | WidgetShortcutOpcodeEnum` - numeric opcode used by |func|`tde4.setWidgetShortcut`.",
                 "|",
                 "Referenced by:",
@@ -4696,11 +5526,17 @@
             "doc_lines": [
                 "|value|`0` - Generic activation/click action used by many widgets (e.g. button, menu, option-menu, toggle, tabs)."
             ],
+            "doc_blocks": [
+                "|value|`0` - Generic activation/click action used by many widgets (e.g. button, menu, option-menu, toggle, tabs)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.DCLICK": {
             "doc": {},
             "doc_lines": [
+                "|value|`1` - Double-click action for widgets that support double-click interaction (e.g. list, textarea, some menu/file-list paths)."
+            ],
+            "doc_blocks": [
                 "|value|`1` - Double-click action for widgets that support double-click interaction (e.g. list, textarea, some menu/file-list paths)."
             ],
             "doc_lines_kind": "constant"
@@ -4710,11 +5546,17 @@
             "doc_lines": [
                 "|value|`2` - Widget value changed (used by editable/value widgets such as textfield, textarea, scale, slider, scroll widgets, and curve-area value edits)."
             ],
+            "doc_blocks": [
+                "|value|`2` - Widget value changed (used by editable/value widgets such as textfield, textarea, scale, slider, scroll widgets, and curve-area value edits)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.DRAG": {
             "doc": {},
             "doc_lines": [
+                "|value|`3` - Drag/update-in-progress action during pointer dragging (e.g. list drag, pane drag, scale/slider/scroll drag, curve-area drag)."
+            ],
+            "doc_blocks": [
                 "|value|`3` - Drag/update-in-progress action during pointer dragging (e.g. list drag, pane drag, scale/slider/scroll drag, curve-area drag)."
             ],
             "doc_lines_kind": "constant"
@@ -4724,11 +5566,17 @@
             "doc_lines": [
                 "|value|`4` - Collapse/expand action for hierarchical list/tree style widgets."
             ],
+            "doc_blocks": [
+                "|value|`4` - Collapse/expand action for hierarchical list/tree style widgets."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.PREDISPLAY_HOOK": {
             "doc": {},
             "doc_lines": [
+                "|value|`5` - Pre-display hook action fired immediately before display of certain widgets (used by context menu pre-display callbacks)."
+            ],
+            "doc_blocks": [
                 "|value|`5` - Pre-display hook action fired immediately before display of certain widgets (used by context menu pre-display callbacks)."
             ],
             "doc_lines_kind": "constant"
@@ -4738,11 +5586,17 @@
             "doc_lines": [
                 "|value|`6` - Transform operation action (observed in curve-area transform interactions)."
             ],
+            "doc_blocks": [
+                "|value|`6` - Transform operation action (observed in curve-area transform interactions)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.DOWN_CLICK": {
             "doc": {},
             "doc_lines": [
+                "|value|`7` - Mouse-down action emitted before button release (used by up/down-action button mode and shortcut-triggered button handling)."
+            ],
+            "doc_blocks": [
                 "|value|`7` - Mouse-down action emitted before button release (used by up/down-action button mode and shortcut-triggered button handling)."
             ],
             "doc_lines_kind": "constant"
@@ -4752,11 +5606,17 @@
             "doc_lines": [
                 "|value|`8` - Selection action (observed in curve-area selection handling)."
             ],
+            "doc_blocks": [
+                "|value|`8` - Selection action (observed in curve-area selection handling)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.CV_PRE_EDIT": {
             "doc": {},
             "doc_lines": [
+                "|value|`9` - Curve-vertex pre-edit action (curve-area specific)."
+            ],
+            "doc_blocks": [
                 "|value|`9` - Curve-vertex pre-edit action (curve-area specific)."
             ],
             "doc_lines_kind": "constant"
@@ -4766,11 +5626,17 @@
             "doc_lines": [
                 "|value|`10` - Curve-vertex edit-in-progress action (curve-area specific)."
             ],
+            "doc_blocks": [
+                "|value|`10` - Curve-vertex edit-in-progress action (curve-area specific)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.CV_EDIT_RELEASE": {
             "doc": {},
             "doc_lines": [
+                "|value|`11` - Curve-vertex edit release/finalization action (curve-area specific)."
+            ],
+            "doc_blocks": [
                 "|value|`11` - Curve-vertex edit release/finalization action (curve-area specific)."
             ],
             "doc_lines_kind": "constant"
@@ -4780,11 +5646,17 @@
             "doc_lines": [
                 "|value|`12` - Deselection action (observed in curve-area deselection handling)."
             ],
+            "doc_blocks": [
+                "|value|`12` - Deselection action (observed in curve-area deselection handling)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.VALUE_CHANGED_ALT": {
             "doc": {},
             "doc_lines": [
+                "|value|`13` - Alternative value-changed action (observed in textarea-specific edit flows)."
+            ],
+            "doc_blocks": [
                 "|value|`13` - Alternative value-changed action (observed in textarea-specific edit flows)."
             ],
             "doc_lines_kind": "constant"
@@ -4794,11 +5666,17 @@
             "doc_lines": [
                 "|value|`14` - Second alternative value-changed action (observed in textarea-specific extended edit flows)."
             ],
+            "doc_blocks": [
+                "|value|`14` - Second alternative value-changed action (observed in textarea-specific extended edit flows)."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackActionEnum.LOOSE_FOCUS": {
             "doc": {},
             "doc_lines": [
+                "|value|`15` - Focus-loss action (observed in textarea focus transitions)."
+            ],
+            "doc_blocks": [
                 "|value|`15` - Focus-loss action (observed in textarea focus transitions)."
             ],
             "doc_lines_kind": "constant"
@@ -4909,11 +5787,17 @@
             "doc_lines": [
                 "|value|`0` - A mouse button was pressed down."
             ],
+            "doc_blocks": [
+                "|value|`0` - A mouse button was pressed down."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackRawEventEnum.BUTTON_UP": {
             "doc": {},
             "doc_lines": [
+                "|value|`1` - A mouse button was released."
+            ],
+            "doc_blocks": [
                 "|value|`1` - A mouse button was released."
             ],
             "doc_lines_kind": "constant"
@@ -4923,11 +5807,17 @@
             "doc_lines": [
                 "|value|`2` - A mouse button was double-clicked."
             ],
+            "doc_blocks": [
+                "|value|`2` - A mouse button was double-clicked."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackRawEventEnum.MOTION": {
             "doc": {},
             "doc_lines": [
+                "|value|`3` - The mouse was moved."
+            ],
+            "doc_blocks": [
                 "|value|`3` - The mouse was moved."
             ],
             "doc_lines_kind": "constant"
@@ -4937,6 +5827,9 @@
             "doc_lines": [
                 "|value|`4` - The mouse was moved without any buttons pressed."
             ],
+            "doc_blocks": [
+                "|value|`4` - The mouse was moved without any buttons pressed."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackRawEventEnum.KEYPRESS": {
@@ -4944,11 +5837,17 @@
             "doc_lines": [
                 "|value|`5` - A keypress event was generated."
             ],
+            "doc_blocks": [
+                "|value|`5` - A keypress event was generated."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackRawEventEnum.WHEEL": {
             "doc": {},
             "doc_lines": [
+                "|value|`6` - The mouse wheel was scrolled."
+            ],
+            "doc_blocks": [
                 "|value|`6` - The mouse wheel was scrolled."
             ],
             "doc_lines_kind": "constant"
@@ -5033,6 +5932,9 @@
             "doc_lines": [
                 "|value|`1` - The Ctrl key was pressed."
             ],
+            "doc_blocks": [
+                "|value|`1` - The Ctrl key was pressed."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackModKeysEnum.ALT_PRESSED": {
@@ -5040,11 +5942,17 @@
             "doc_lines": [
                 "|value|`2` - The Alt key was pressed."
             ],
+            "doc_blocks": [
+                "|value|`2` - The Alt key was pressed."
+            ],
             "doc_lines_kind": "constant"
         },
         "tde4.WidgetCallbackModKeysEnum.SHIFT_PRESSED": {
             "doc": {},
             "doc_lines": [
+                "|value|`4` - The Shift key was pressed."
+            ],
+            "doc_blocks": [
                 "|value|`4` - The Shift key was pressed."
             ],
             "doc_lines_kind": "constant"
@@ -30120,7 +31028,9 @@
                 "Contract": {
                     "general": [
                         "MUST set the frame edit position of the point group for the given camera and frame.",
-                        "For object and mocap point groups, this operation MUST set the position of the point group in the coordinate system of |var|`camera_id` for the given frame.",
+                        "For object point groups, this operation MUST set the point-group position in the 3DE coordinate system associated with |var|`camera_id` for the given frame.",
+                        "For mocap point groups, this operation MUST set the point-group position in scene coordinates for the given frame. |var|`camera_id` selects the camera/frame context but does not transform |var|`position`.",
+                        "For object point groups, callers that start with a scene-space position MUST convert it with |func|`tde4.convertObjectPGroupTransformationWorldTo3DE` before passing it as |var|`position`.",
                         "For camera point groups, this operation MUST set the camera position for the given frame.",
                         "Callers MUST NOT assume this function is a direct inverse of |func|`tde4.getPGroupPosition3D`; getter values are obtained through type-specific filtered/scaled paths."
                     ]
@@ -30136,9 +31046,7 @@
                         "Frame index where the position is updated."
                     ],
                     "position": [
-                        "Target 3D position vector.",
-                        "For object and mocap point groups, |var|`position` represents the point-group position in the coordinate system of |var|`camera_id`.",
-                        "For the camera point group, |var|`position` represents the camera position in world coordinates."
+                        "Target 3D position vector. For an object point group, |var|`position` is the point-group position in the 3DE coordinate system associated with |var|`camera_id`; convert a scene-space position with |func|`tde4.convertObjectPGroupTransformationWorldTo3DE` first. For a mocap point group, |var|`position` is the point-group position in scene coordinates, and |var|`camera_id` only selects the camera/frame context. For the camera point group, |var|`position` represents the camera position in world coordinates."
                     ]
                 },
                 "Returns": [
@@ -30176,7 +31084,8 @@
                     "tde4.setPGroupScale3D",
                     "tde4.getPGroupEditCurveGlobalSpace",
                     "tde4.filterPGroup",
-                    "tde4.getPGroupType"
+                    "tde4.getPGroupType",
+                    "tde4.convertObjectPGroupTransformationWorldTo3DE"
                 ]
             },
             "examples": [
@@ -30230,7 +31139,9 @@
                 "Contract": {
                     "general": [
                         "MUST set the frame edit rotation of the point group for the given camera and frame.",
-                        "For object and mocap point groups, this operation MUST set the rotation of the point group in the coordinate system of |var|`camera_id` for the given frame.",
+                        "For object point groups, this operation MUST set the point-group rotation in the 3DE coordinate system associated with |var|`camera_id` for the given frame.",
+                        "For mocap point groups, this operation MUST set the point-group rotation in scene coordinates for the given frame. |var|`camera_id` selects the camera/frame context but does not transform |var|`rotation`.",
+                        "For object point groups, callers that start with a scene-space transform MUST convert it with |func|`tde4.convertObjectPGroupTransformationWorldTo3DE` before passing its returned matrix as |var|`rotation`.",
                         "For camera point groups, this operation MUST set the camera rotation for the given frame.",
                         "Callers MUST NOT assume this function is a direct inverse of |func|`tde4.getPGroupRotation3D`; getter values are obtained through type-specific filtered/scaled paths."
                     ]
@@ -30246,9 +31157,7 @@
                         "Frame index where the rotation is updated."
                     ],
                     "rotation": [
-                        "Target 3x3 rotation matrix.",
-                        "For object and mocap point groups, |var|`rotation` represents the point-group rotation in the coordinate system of |var|`camera_id`.",
-                        "For the camera point group, |var|`rotation` represents the camera rotation in world coordinates."
+                        "Target 3x3 rotation matrix. For an object point group, |var|`rotation` is the point-group rotation in the 3DE coordinate system associated with |var|`camera_id`; convert a scene-space transform with |func|`tde4.convertObjectPGroupTransformationWorldTo3DE` first and use its returned matrix. For a mocap point group, |var|`rotation` is the point-group rotation in scene coordinates, and |var|`camera_id` only selects the camera/frame context. For the camera point group, |var|`rotation` represents the camera rotation in world coordinates."
                     ]
                 },
                 "Returns": [
@@ -30286,7 +31195,8 @@
                     "tde4.setPGroupScale3D",
                     "tde4.getPGroupEditCurveGlobalSpace",
                     "tde4.filterPGroup",
-                    "tde4.getPGroupType"
+                    "tde4.getPGroupType",
+                    "tde4.convertObjectPGroupTransformationWorldTo3DE"
                 ]
             },
             "examples": [

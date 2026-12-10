@@ -1,12 +1,12 @@
 {
-    "$schema": "https://sci-d-vis.com/schema/wtrl-json-0.1.0.schema.json",
-    "$id": "urn:waterlint:wtrl-json:0.20.4:core:rfc-2119:8f64e31a69c67fa3dc75331037985f067850b2ad3fe17cbba4347ed3f660f173",
+    "$schema": "https://sci-d-vis.com/schema/wtrl-json-0.3.0.schema.json",
+    "$id": "urn:waterlint:wtrl-json:0.26.1:core:rfc-2119:b84838dc5b37520957ec4857a529a89481c89e2f9b74d0351e5beca3d5dc9dd4",
     "__WTRL_VERSION__": {
-        "waterloo": "0.12.4",
-        "schema": "0.1.0"
+        "waterloo": "0.26.1",
+        "schema": "0.3.0"
     },
     "__WTRL_META__": {
-        "generated_at": "2026-07-10T18:22:37+02:00",
+        "generated_at": "2026-12-10T11:08:13+01:00",
         "generator": "waterlint",
         "scope": "core",
         "flavour": "rfc-2119"
@@ -79,12 +79,18 @@
             "doc_lines": [
                 "A supported index component type, either `int` or `str`."
             ],
+            "doc_blocks": [
+                "A supported index component type, either `int` or `str`."
+            ],
             "annotation": "int | str",
             "doc_lines_kind": "type"
         },
         "tde4_script_config.IndexPath": {
             "doc": {},
             "doc_lines": [
+                "A tuple of index components used to address one stored value."
+            ],
+            "doc_blocks": [
                 "A tuple of index components used to address one stored value."
             ],
             "annotation": "tuple[int | str, ...]",
@@ -95,12 +101,18 @@
             "doc_lines": [
                 "A tuple representation used while traversing the tree for serialization."
             ],
+            "doc_blocks": [
+                "A tuple representation used while traversing the tree for serialization."
+            ],
             "annotation": "tuple[int | str | None, ...]",
             "doc_lines_kind": "type"
         },
         "tde4_script_config.ConfigValue": {
             "doc": {},
             "doc_lines": [
+                "A stored scalar value, either `int`, `float`, or `str`."
+            ],
+            "doc_blocks": [
                 "A stored scalar value, either `int`, `float`, or `str`."
             ],
             "annotation": "int | float | str",
@@ -111,6 +123,9 @@
             "doc_lines": [
                 "The nested dictionary shape used to store one indexed value tree."
             ],
+            "doc_blocks": [
+                "The nested dictionary shape used to store one indexed value tree."
+            ],
             "annotation": "dict[int | str | None, object]",
             "doc_lines_kind": "type"
         },
@@ -119,12 +134,18 @@
             "doc_lines": [
                 "The mapping from index-type strings to index trees for one tag."
             ],
+            "doc_blocks": [
+                "The mapping from index-type strings to index trees for one tag."
+            ],
             "annotation": "dict[str, dict[int | str | None, object]]",
             "doc_lines_kind": "type"
         },
         "tde4_script_config.EntriesByTag": {
             "doc": {},
             "doc_lines": [
+                "The top-level mapping from tags to their per-index-type trees."
+            ],
+            "doc_blocks": [
                 "The top-level mapping from tags to their per-index-type trees."
             ],
             "annotation": "dict[str, dict[str, dict[int | str | None, object]]]",
