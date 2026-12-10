@@ -1,12 +1,12 @@
 {
     "$schema": "https://sci-d-vis.com/schema/wtrl-json-0.3.0.schema.json",
-    "$id": "urn:waterlint:wtrl-json:0.26.1:core:rfc-2119:bb7d2b4df69769cfa49dc46f7ced2b09e7f57f0eaac1c785d1a825fa8b32c07d",
+    "$id": "urn:waterlint:wtrl-json:0.26.1:core:rfc-2119:baf96fbb7e31a0a20e6072568b1d592c1e4d15e4ce52a80e914cbefc80d3d476",
     "__WTRL_VERSION__": {
         "waterloo": "0.26.1",
         "schema": "0.3.0"
     },
     "__WTRL_META__": {
-        "generated_at": "2026-12-10T11:08:10+01:00",
+        "generated_at": "2026-12-10T12:23:37+01:00",
         "generator": "waterlint",
         "scope": "core",
         "flavour": "rfc-2119"
